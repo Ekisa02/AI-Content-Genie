@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Content Genie",
+  "description": "A powerful content generation tool powered by Google's Gemini API. Create various types of content, specify the tone, and use voice commands and text-to-speech for a seamless experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
